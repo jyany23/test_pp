@@ -3,7 +3,11 @@
     "allow": [
       "Bash(npx @nestjs/cli new . --package-manager npm --skip-git)",
       "Bash(npm install:*)",
-      "Bash(cat:*)"
+      "Bash(cat:*)",
+      "Bash(docker run:*)",
+      "Bash(postgres:16)",
+      "Bash(docker ps:*)",
+      "Bash(timeout 10 npm run start:*)"
     ]
   }
 }
